@@ -18,7 +18,7 @@ Free and open source (MIT). It works on a new vault or on the one you already ha
   - `vault-new-note`: creates a note by the rules. Right folder, right name, allowed values only.
   - `vault-check`: finds the notes that break the rules and offers fixes in numbered batches. Nothing changes without your yes.
   - `vault-evolve`: changes the rules with you, then brings your notes in line.
-- **An example contract** for a one-person design studio, in `examples/`.
+- **Example contracts** in `examples/`: a one-person design studio, a teacher, a researcher, a student, a writer, a consultant and a small club.
 
 No community plugin. Only features that ship with Obsidian: Properties, Templates and Bases. As many note types as you need.
 
