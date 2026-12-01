@@ -16,7 +16,7 @@ jobs:
       - name: Build the zip
         run: |
           mkdir -p dist/ai-ready-starter
-          cp -r README.md SETUP.md LICENSE CHANGELOG.md templates skills examples dist/ai-ready-starter/
+          cp -r README.md SETUP.md USER-GUIDE.md LICENSE CHANGELOG.md templates skills examples dist/ai-ready-starter/
           cd dist && zip -r ai-ready-starter.zip ai-ready-starter
       - name: Publish the release
         env:

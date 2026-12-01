@@ -2,7 +2,7 @@
 
 Your AI is only as good as what it knows about your notes. Point it at a folder of loose notes and it guesses: what kind of note is this, which fields matter, where does a new one go, is that project finished or not? Sometimes it guesses right. Often it does not, and you clean up after it.
 
-This kit removes the guessing. Your AI interviews you, then writes down the rules of your vault in one file, `VAULT.md`: the kinds of notes you keep, the details each one holds, the values those details allow, where each note goes and when it counts as done. From then on, your AI reads the rules before it writes anything. Four small skills keep it that way.
+This kit removes the guessing. Your AI interviews you, then writes down the rules of your vault in one file, `VAULT.md`: the kinds of notes you keep, the details each one holds, the values those details allow, where each note goes and when it counts as done. From then on, your AI reads the rules before it writes anything. A set of small skills keeps it that way. A second set lets your AI build wikis for you: knowledge bases that it writes and maintains from the sources you choose.
 
 How to use it:
 
@@ -21,8 +21,8 @@ The kit folder is the folder that holds this file, usually `ai-ready-starter/` i
 There are three parts:
 
 1. Now: understand what the vault is for, design the note types with your human, write `VAULT.md`, and create the folders, templates and one view per type.
-2. Now: install the four skills of this kit and run one of them once.
-3. Later: your human runs the skills. `vault-interview` fills the vault a little each day, `vault-new-note` creates notes by the rules, `vault-check` finds notes that break the rules, and `vault-evolve` changes the rules when needs change.
+2. Now: install the skills of this kit and run one of them once.
+3. Later: your human runs the skills. `vault-interview` fills the vault a little each day, `vault-new-note` creates notes by the rules, `vault-check` finds notes that break the rules, and `vault-evolve` changes the rules when needs change. The `wiki-*` skills build and maintain LLM wikis: knowledge bases on one topic, written by the AI from sources that your human chooses.
 
 Ground rules for the whole setup:
 
@@ -71,9 +71,9 @@ Wait for a clear yes. A change request means: update the plan, show it again, wa
 
 ## Step 5: Write the rules
 
-1. Copy `templates/VAULT.md` from the kit to the root of the vault. Fill it in with the approved design: one type block per type, the vault-wide rules, the owner, the purpose and the date. Delete the comment line and every line that still holds a `<placeholder>`. Keep the YAML block under each type exactly in the shape of the template: the skills read it. `examples/freelancer/VAULT.md` in the kit shows a filled contract.
+1. Copy `templates/VAULT.md` from the kit to the root of the vault. If a `VAULT.md` exists with only a `## Wikis` section (made by `wiki-create`), keep that section: put it in the new file, before the change log. Fill it in with the approved design: one type block per type, the vault-wide rules, the owner, the purpose and the date. Delete the comment line and every line that still holds a `<placeholder>`. Keep the YAML block under each type exactly in the shape of the template: the skills read it. `examples/freelancer/VAULT.md` in the kit shows a filled contract.
 2. Copy `templates/AGENTS.md` to the root of the vault. If an `AGENTS.md` exists, add the content at its end, after a blank line, instead of replacing it. This file tells every agent that opens the vault to read `VAULT.md` first.
-3. For Claude Code, also create `CLAUDE.md` at the root with one line: `@AGENTS.md`. Claude Code reads `CLAUDE.md`, and that line makes it read `AGENTS.md` too. If a `CLAUDE.md` exists, add the line at its end, unless it already has it.
+3. For Claude Code, also create `CLAUDE.md` at the root with one line: `@AGENTS.md`. Claude Code reads `CLAUDE.md`, and that line makes it read `AGENTS.md` too. If a `CLAUDE.md` exists, add the line at its end, unless it already has it. For Gemini CLI, do the same with `GEMINI.md`: it reads that file, and the line `@AGENTS.md` makes it read `AGENTS.md` too.
 
 Tell your human in one sentence what `VAULT.md` is: "This is the rule book of your vault. I read it before I write anything, and you can read and change it too."
 
@@ -95,7 +95,7 @@ Then give your human these steps, because only they can do them in Obsidian:
 
 ## Step 7: Install the skills
 
-The kit has four skills in `skills/`. Copy the four folders, with all their files, to where your tool looks for skills:
+The kit has two sets of skills in `skills/`: the vault skills (`vault-*`) and the wiki skills (`wiki-*`). Copy every folder, with all its files, to where your tool looks for skills:
 
 | Tool | Copy `skills/*` to |
 | --- | --- |
@@ -103,7 +103,9 @@ The kit has four skills in `skills/`. Copy the four folders, with all their file
 | Codex | `.agents/skills/` in the vault |
 | Gemini CLI, OpenCode, Cursor, others | `.agents/skills/` in the vault. `AGENTS.md` already tells the agent where they are |
 
-Each skill is a folder with a `SKILL.md`. Do not change their content: they read `VAULT.md`, so they already fit this vault.
+Each skill is a folder with a `SKILL.md`. Do not change their content: they read `VAULT.md`, so they already fit this vault. The wiki skills add their own rules to `VAULT.md` (a `## Wikis` section) when your human creates the first wiki. Do not add that section now.
+
+If your human uses several AI tools on this vault, install the skills in the folder of each tool.
 
 Tell your human: "The skills are in a hidden folder (`.claude` or `.agents`). Obsidian does not show it, and that is normal."
 
@@ -116,15 +118,18 @@ If your tool cannot install skills by itself, give your human the shortest exact
 
 Show your human the notes you created, as links, and ask them to open `Home.md` in Obsidian: it lists every type with its table.
 
-If the kit folder is inside the vault, ask whether to delete it now. The vault no longer needs it: the skills hold everything they use. Delete it only after a yes.
+If the kit folder is inside the vault, ask whether to delete it now. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
 
 Then say, in your words:
 
-> "Your vault now has written rules, in VAULT.md. I read them before I write anything, so I guess far less. Four things you can ask me any time:
+> "Your vault now has written rules, in VAULT.md. I read them before I write anything, so I guess far less. Here is what you can ask me any time:
 > 1. 'Interview me': five minutes, and I fill in a bit more of your vault.
 > 2. 'New client: Acme' (or any type): I create the note by the rules.
 > 3. 'Check my vault': I find notes that break the rules and offer fixes.
-> 4. 'I also want to track X' or 'change my structure': I update the rules and the notes with you."
+> 4. 'I also want to track X' or 'change my structure': I update the rules and the notes with you.
+> 5. 'Create a wiki on X': I build a knowledge base on a topic from the sources you give me. Then 'ingest this link', 'ask the wiki', 'grow the wiki', 'check the wiki' and 'graduate this article' keep it alive and turn it into your own notes."
+
+Then offer a first wiki, once: "Is there a topic you want to learn or keep up with? I can start a wiki on it now." On a yes, follow `wiki-create`. On a no, stop here.
 
 ---
 

@@ -10,6 +10,12 @@ The skills of this vault are in `.claude/skills/` or `.agents/skills/`. Each one
 - "New <type>", "add a <type>", "create a note for": `vault-new-note`
 - "Check my vault", "what is broken", "clean up": `vault-check`
 - "I also want to track", "add a type", "change my structure", "rename a status": `vault-evolve`
+- "Create a wiki", "start a wiki on", "build a knowledge base about": `wiki-create`
+- "Ingest this", "add this to the wiki", "add this source": `wiki-ingest`
+- "Ask the wiki", "what does my wiki say about", "according to my sources": `wiki-ask`
+- "Grow the wiki", "explore", "deepen this article", "research what is missing": `wiki-grow`
+- "Check the wiki", "wiki health", "clean up the wiki": `wiki-check`
+- "Graduate this article", "make notes from the wiki", "extract my takeaways": `wiki-graduate`
 
 ## Rules
 
@@ -17,4 +23,5 @@ The skills of this vault are in `.claude/skills/` or `.agents/skills/`. Each one
 - Change only what the request needs. Do not reformat notes you did not need to touch.
 - Keep the owner's words. Write in the owner's language.
 - Use wikilinks (`[[Note name]]`) and link only to notes that exist, unless the owner asks you to create the target.
+- Notes in `Wikis/` are written by AI and follow the `## Wikis` section of `VAULT.md`. Work on them only through the wiki skills. Never treat a wiki article as the owner's own view.
 - When you finish, say which notes you created or changed, as links.

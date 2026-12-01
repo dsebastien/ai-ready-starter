@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Example contracts: `examples/teacher`, `examples/researcher`, `examples/student`, `examples/writer`, `examples/consultant` and `examples/small-club`, with an `examples/README.md`.
+- LLM wiki skills: `wiki-create`, `wiki-ingest`, `wiki-ask`, `wiki-grow`, `wiki-check` and `wiki-graduate`. The wiki rules live in a `## Wikis` section of `VAULT.md`, added with the first wiki.
+- User guide: `USER-GUIDE.md`.
+- The setup offers a first wiki, `AGENTS.md` maps the wiki requests to their skills, and `vault-check` leaves `Wikis/` alone.
 
 ## 1.0.0
 
