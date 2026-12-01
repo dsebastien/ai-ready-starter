@@ -12,10 +12,10 @@ A wiki that the AI writes needs a regular check, or small errors pile up. Report
 1. Read the `## Wikis` section of `VAULT.md`. Find the wiki, or check every wiki in turn when the owner says "all".
 2. List every note in the wiki folder and the files in `raw/`. Read the index and the log.
 3. Run the checks:
-   1. Properties: every note has the properties from the rules, with allowed values, the right `wiki` name and both tags.
+   1. Properties: every note has the properties from the rules for its role, with allowed values, the right `wiki` name and both tags. The `sources` of an article holds source summaries only.
    2. Names: every note follows the file name rule. No two articles cover the same topic under different names.
    3. Index: every article and source summary is in the index, with its current maturity and confidence. No index line points to a missing note.
-   4. Orphans: articles that no other article links to. The fix is a link from the Related section of the nearest article.
+   4. Orphans and one-way links: articles that no other article links to (the fix is a link from the Related section of the nearest article), and articles that link to B while B's Related section does not name them.
    5. Wanted: links to articles that do not exist. Sort them into likely topics to write and likely typos.
    6. Missing links: an article names a topic that has its own article, without a link.
    7. Contradictions: two articles that say different things about the same point. Quote both.
@@ -23,9 +23,9 @@ A wiki that the AI writes needs a regular check, or small errors pile up. Report
    9. Maturity: compute it for each article and compare with the stored value.
    10. Raw sources: files in `raw/` with no source summary.
    11. Review: articles that are `substantial` or `mature` and still `reviewed: false`. Sort them by the number of other articles that link to them.
-   12. Setup: the wiki is listed under "Wikis in this vault" in `VAULT.md`, its `.base` file exists and filters on the right tag, the index embeds it, and `Home.md` links to the index when it exists.
+   12. Setup: the wiki is listed under "Wikis in this vault" in `VAULT.md`, its `.base` file exists and filters on the right tag, the index embeds it, `Home.md` links to the index when it exists, and `AGENTS.md` names the wiki skills (the lines of `wiki-create` step 1).
 4. Report. Start with a count per check and the one problem to fix first: contradictions come before sourcing, sourcing before structure. Then number every finding, with at most ten notes per finding, and say the fix you would make.
-5. After a yes, fix the mechanical ones: properties, the index, maturity values, missing links, orphans, the Related sections, the setup. A rename needs its own yes. Do not settle a contradiction yourself: show it and ask, or add it to Open questions. Offer `wiki-ingest` for the raw files and `wiki-grow` for the weak articles.
+5. After a yes, fix the mechanical ones: properties, the index, maturity values, missing links, orphans, the Related sections, the setup. A rename needs its own yes. For a contradiction between sources, apply the disagreement rule of the `## Wikis` section: write which side the evidence supports and why, or keep the point open when it favours no side. For two articles that contradict each other with no source to settle it, quote both and ask. Offer `wiki-ingest` for the raw files and `wiki-grow` for the weak articles.
 6. Add a `check` entry to the log, with the counts and what you fixed.
 
 ## Rules

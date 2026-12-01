@@ -21,7 +21,7 @@ Wikis/
 - File names never contain `\ / : * ? " < > | # ^ [ ]`. Replace them with a dash or drop them.
 - `raw/` holds the sources: files the owner drops in, and the text of web pages saved as Markdown. The AI reads `raw/` and adds to it. It never edits or deletes a file there.
 - The slug of a wiki is its name in lowercase, with dashes for spaces and no other signs: "Machine Learning" gives `machine-learning`.
-- Wiki notes and the `.base` file of a wiki stay in `Wikis/`. The vault-wide rules for the inbox and for views do not apply to them.
+- Wiki notes and the `.base` file of a wiki stay in `Wikis/`. The vault-wide rules for the inbox and for views, when this file has them, do not apply to them.
 
 ### Properties
 
@@ -52,6 +52,8 @@ tags:
 - `low`: one weak source, or little material.
 - `uncertain`: a guess, an extrapolation, or a point where sources disagree and the evidence does not favour a side.
 
+A source that contradicts itself counts for neither side. When the main claims of an article differ in confidence, the article takes the lowest of them, and the text says which points are better supported.
+
 The confidence of an article describes its sourced content. Text that comes from the AI's general knowledge, with no source in the wiki, is never above `low` by itself, and its paragraph ends with "(no source)".
 
 ### Maturity
@@ -65,7 +67,7 @@ Compute it each time an article is written or changed. Check from the top and ta
 | `draft` | 150 words or more |
 | `stub` | less than that |
 
-Count the words of the prose only: leave out the properties, the text of wikilinks, and the Sources and Related sections. Count the entries of `sources`. Count the links to other articles of the same wiki (not to source summaries).
+Count the words of the prose only: leave out the properties, every wikilink, the headings, the tables, and the Sources and Related sections. The Key points count. Count the entries of `sources`. Count the other articles of the same wiki that the text links to: each article once, without the links of the Related section and without the links to source summaries.
 
 ### Articles
 
@@ -134,11 +136,11 @@ The index is the entry point for people and for AI. The AI keeps it up to date a
 - <Open questions worth a source or a session, and topics someone asked about that no article links to yet>
 ```
 
-Group the articles under sub-headings when there are more than about 30.
+Keep the four headings of the index, even when a list is still empty. Group the articles under sub-headings when there are more than about 30.
 
 ### Log
 
-One entry per operation, at the end of the log:
+The log starts with the heading `# <Wiki name> Wiki - Log`. Then one entry per operation, at the end of the log:
 
 ```markdown
 ## YYYY-MM-DD HH:mm <operation>: <title>
@@ -154,7 +156,7 @@ Operations: `create`, `ingest`, `ask`, `grow`, `check`, `graduate`. Leave out th
 - Only the owner sets `reviewed: true`. A new article is `reviewed: false`. An article goes back to `reviewed: false` when its claims change. It keeps its value when only links, properties, or the Related and "In my notes" sections change.
 - Never invent a source, a quote, a number or a link.
 - Never delete a wiki note. Merge or rename one only after a yes.
-- The vault skills (`vault-check`, `vault-new-note`) leave `Wikis/` alone. `wiki-check` looks after it.
+- The vault skills (`vault-check`, `vault-new-note`), when the vault has them, leave `Wikis/` alone. `wiki-check` looks after it.
 
 ### Wikis in this vault
 

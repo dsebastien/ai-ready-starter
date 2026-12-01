@@ -19,7 +19,7 @@ Read `VAULT.md` at the root of the vault and look for its `## Wikis` section.
 
 In the first two cases, the placeholder line under "Wikis in this vault" goes away when step 3 adds the real line.
 
-Then make sure that other agents find the wiki skills. If `AGENTS.md` at the root of the vault does not name `wiki-create`, add these lines to it (create the file when it is missing):
+Then make sure that other agents find the wiki skills. If `AGENTS.md` at the root of the vault does not name `wiki-create`, add the lines below to it. When `AGENTS.md` is missing, create it, and start it with: "Read `VAULT.md` before you write in this vault. The skills are in `.claude/skills/` or `.agents/skills/`: each one is a folder with a `SKILL.md`. Follow the matching one when the owner asks for:". In that case, also create `CLAUDE.md` (for Claude Code) or `GEMINI.md` (for Gemini CLI) with the one line `@AGENTS.md`, when the owner uses that tool and the file is missing.
 
 ```markdown
 - "Create a wiki", "start a wiki on", "build a knowledge base about": `wiki-create`
