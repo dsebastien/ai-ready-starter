@@ -36,9 +36,19 @@ No community plugin. Only features that ship with Obsidian: Properties, Template
 
 ## Quick start
 
+The short way: open your AI tool in your vault folder (or in an empty folder, for a new vault) and paste this sentence. Your AI gets the kit itself.
+
+```text
+Download https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip, unzip it in this folder, then read ai-ready-starter/SETUP.md and set up my AI-ready vault.
+```
+
+This needs an AI tool that can download files and run commands. If yours can't, the other way works with any tool:
+
 1. **Download** [the latest release](https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip) and unzip it into your vault folder (or into an empty folder, for a new vault).
 2. **Open your AI tool in that folder**: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, or any AI tool that can read and write files there.
-3. **Say**: `Read ai-ready-starter/SETUP.md and set up my AI-ready vault.` Then answer its questions. It shows you the full plan and builds nothing before you say yes.
+3. **Say**: `Read ai-ready-starter/SETUP.md and set up my AI-ready vault.`
+
+Either way, answer its questions. It shows you the full plan and builds nothing before you say yes.
 
 After that, talk to your AI in plain words:
 

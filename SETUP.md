@@ -10,6 +10,14 @@ How to use it:
 2. Open your AI tool (Claude Code, Codex, Gemini CLI, OpenCode, Cursor) in the vault folder.
 3. Say: "Read ai-ready-starter/SETUP.md and set up my AI-ready vault." Then answer its questions.
 
+Or skip the download. Open your AI tool in the vault folder and paste this sentence. Your AI downloads the kit and unzips it into an `ai-ready-starter` folder itself:
+
+```text
+Download https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip, unzip it in this folder, then read ai-ready-starter/SETUP.md and set up my AI-ready vault.
+```
+
+This needs an AI tool that can download files and run commands. The steps above work for the others.
+
 ---
 
 ## Instructions for the agent
@@ -119,7 +127,7 @@ If your tool cannot install skills by itself, give your human the shortest exact
 
 Show your human the notes you created, as links, with `Start here.md` first. Ask them to open `Start here.md` in Obsidian for their first week, then `Home.md`: it lists every type with its table.
 
-If the kit folder is inside the vault, ask whether to delete it now. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
+If the kit folder is inside the vault, ask whether to delete it now, with `ai-ready-starter.zip` when you downloaded it yourself. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
 
 Then say, in your words:
 

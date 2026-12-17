@@ -7,6 +7,7 @@
 - User guide: `USER-GUIDE.md`.
 - The setup offers a first wiki, `AGENTS.md` maps the wiki requests to their skills, and `vault-check` leaves `Wikis/` alone.
 - `Start here.md`: the setup copies it to the root of the vault and links it from `Home.md`. One screen with a first week of requests, where to learn knowledge management, and where the kit comes from. `vault-check` leaves it alone.
+- A start with no download: one sentence pasted into an AI tool that can download files and run commands gets the kit and starts the setup. The download steps stay for the other tools.
 
 ## 1.0.0
 

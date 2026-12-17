@@ -41,6 +41,16 @@ No community plugin. The kit only uses features that ship with Obsidian: Propert
 
 ## Install and first run
 
+### The short way: paste one sentence
+
+Open your AI tool in your vault folder (for a new vault, in an empty folder) and paste this:
+
+```text
+Download https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip, unzip it in this folder, then read ai-ready-starter/SETUP.md and set up my AI-ready vault.
+```
+
+Your AI downloads the kit, unzips it into an `ai-ready-starter` folder and starts the setup. This needs an AI tool that can download files and run commands. If yours can't, follow the three steps below: they work with any tool.
+
 ### 1. Unzip the kit
 
 Download [the latest release](https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip) and unzip it into your vault folder. For a new vault, unzip it into an empty folder. You get an `ai-ready-starter` folder.
@@ -85,7 +95,7 @@ Your AI can't click in Obsidian for you, so this part is yours:
 
 To create a note from a template later, open the command palette (Ctrl+P, or Cmd+P on a Mac), type "Insert template" and pick the kind of note. Or simply ask your AI.
 
-Once the setup is done, your AI asks whether to delete the `ai-ready-starter` folder. Your vault no longer needs it: the skills carry everything they use, and this guide is online.
+Once the setup is done, your AI asks whether to delete the `ai-ready-starter` folder (and the zip file, when it downloaded the kit itself). Your vault no longer needs it: the skills carry everything they use, and this guide is online.
 
 ## Your vault after the setup
 
