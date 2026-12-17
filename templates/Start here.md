@@ -26,7 +26,6 @@ Building one is a skill, and I teach it:
 
 - [My YouTube channel](https://www.youtube.com/@dsebastien)
 - [Knowledge Management for Beginners](https://store.dsebastien.net/product/knowledge-management-for-beginners), my course
-- [The free learning paths](https://learn.knowii.net)
 - [My newsletter](https://www.dsebastien.net/newsletter/)
 
 ## Where this starter comes from
