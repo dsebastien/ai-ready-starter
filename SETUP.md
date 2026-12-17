@@ -7,7 +7,7 @@ This kit removes the guessing. Your AI interviews you, then writes down the rule
 How to use it:
 
 1. Unzip the kit into the folder of your Obsidian vault, or into an empty folder for a new vault. You get an `ai-ready-starter` folder.
-2. Open your AI tool (Claude Code, Codex, Gemini CLI, OpenCode, Cursor) in the vault folder.
+2. Open your AI tool (Claude Code, Codex, OpenCode, Cursor, or any AI tool that can read and write files) in the vault folder.
 3. Say: "Read ai-ready-starter/SETUP.md and set up my AI-ready vault." Then answer its questions.
 
 Or skip the download. Open your AI tool in the vault folder and paste this sentence. Your AI downloads the kit and unzips it into an `ai-ready-starter` folder itself:

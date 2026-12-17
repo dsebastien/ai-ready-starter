@@ -15,7 +15,7 @@ New here? Read the [user guide](USER-GUIDE.md).
 ## What you get
 
 - **`SETUP.md`**: the guide your AI follows. A short interview (goal first), a design of your note types with you, a plan you approve, and only then the build.
-- **`VAULT.md`, your vault contract**: the rules of your vault, in plain Markdown, in a shape both you and your AI can read. Plus an `AGENTS.md` that tells every agent to read it first, and a `CLAUDE.md` and a `GEMINI.md` that point Claude Code and Gemini CLI to it.
+- **`VAULT.md`, your vault contract**: the rules of your vault, in plain Markdown, in a shape both you and your AI can read. Plus an `AGENTS.md` that tells every agent to read it first, and a `CLAUDE.md` and a `GEMINI.md` for the tools that read those files instead.
 - **The structure, built for you**: one folder, one template and one Bases view per note type, and a `Home` note that links them. Plus a `Start here` note for your first week, which you can delete when you're done with it.
 - **The vault skills**, for your own notes:
   - `vault-interview`: five minutes a day, one topic. Your AI asks a few questions and fills your vault with what you tell it. When you keep mentioning something your vault can't hold, it proposes a new note type.
@@ -45,7 +45,7 @@ Download https://github.com/dsebastien/ai-ready-starter/releases/latest/download
 This needs an AI tool that can download files and run commands. If yours can't, the other way works with any tool:
 
 1. **Download** [the latest release](https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip) and unzip it into your vault folder (or into an empty folder, for a new vault).
-2. **Open your AI tool in that folder**: Claude Code, Codex, Gemini CLI, OpenCode, Cursor, or any AI tool that can read and write files there.
+2. **Open your AI tool in that folder**: Claude Code, Codex, OpenCode, Cursor, or any AI tool that can read and write files there.
 3. **Say**: `Read ai-ready-starter/SETUP.md and set up my AI-ready vault.`
 
 Either way, answer its questions. It shows you the full plan and builds nothing before you say yes.

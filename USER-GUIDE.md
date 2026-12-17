@@ -34,7 +34,7 @@ The two sides stay apart on purpose. Research written by an AI should never pass
 ## What you need
 
 - **Obsidian 1.9 or later.** The kit uses Bases (tables over your notes), which arrived in 1.9. You can see your version in Settings > General.
-- **An AI tool that can read and write files in your vault folder.** For example Claude Code, Codex, Gemini CLI, OpenCode or Cursor. A chat in a browser tab can't do this: the AI must work on the files themselves.
+- **An AI tool that can read and write files in your vault folder.** For example Claude Code, Codex, OpenCode or Cursor. A chat in a browser tab can't do this: the AI must work on the files themselves.
 - **A backup, if you start from an existing vault.** The setup never deletes, moves or renames your notes; it only adds. Still, make a copy of the vault folder (or check that your sync tool keeps file history) before the first run.
 
 No community plugin. The kit only uses features that ship with Obsidian: Properties, Templates and Bases.
