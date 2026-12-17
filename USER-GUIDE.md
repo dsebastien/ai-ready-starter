@@ -91,7 +91,7 @@ Your AI can't click in Obsidian for you, so this part is yours:
 
 1. Open Settings (the gear icon, bottom left).
 2. Open "Core plugins" and turn on **Templates** and **Bases**.
-3. Back in your vault, open `Home.md`. It lists every kind of note with its table.
+3. Back in your vault, open `Start here.md` first: one request a day for your first week. Then open `Home.md`. It lists every kind of note with its table.
 
 To create a note from a template later, open the command palette (Ctrl+P, or Cmd+P on a Mac), type "Insert template" and pick the kind of note. Or simply ask your AI.
 
