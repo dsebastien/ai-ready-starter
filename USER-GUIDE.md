@@ -97,6 +97,7 @@ Once the setup is done, your AI asks whether to delete the `ai-ready-starter` fo
 | `Templates/` | One template per kind of note, for the Templates core plugin. On an existing vault, your own templates folder is used instead. |
 | `Views/` | One Bases file per kind of note: a table of all those notes, with an "Open" table for kinds that have a status. |
 | `Home.md` | Your start page: a link to `VAULT.md` and every table, one heading per kind of note. Wikis appear here too. |
+| `Start here.md` | One screen for your first week: what you have now, one request a day to try, and where to learn more about knowledge management. It's yours: change it or delete it. |
 | `Inbox/` | Where notes without a kind go. |
 | One folder per kind of note | `Clients/`, `Lessons/`, `Books/`... named in your words. Plus `Archive/<Folder>/` for kinds whose done notes move away. |
 | `About me.md` | What the interview learned about you and what this vault is for. Your AI reads it at every interview. |
@@ -136,7 +137,7 @@ Check my vault.
 
 Your AI compares your notes with `VAULT.md` and reports what breaks the rules: a missing status, a value that isn't allowed, a note in the wrong folder, a link to a note that doesn't exist. It starts with the one fix that clears the most problems, then numbers every problem, so you can answer "fix 1 and 3".
 
-Nothing changes without your yes. It never deletes a note and never touches the text of your notes, only their details, tags and place. It leaves your wikis, your templates and views, and the notes that belong at the root (`VAULT.md`, `AGENTS.md`, `Home.md`, `About me.md` and the like) alone. Run it after a big import, or once a week.
+Nothing changes without your yes. It never deletes a note and never touches the text of your notes, only their details, tags and place. It leaves your wikis, your templates and views, and the notes that belong at the root (`VAULT.md`, `AGENTS.md`, `Home.md`, `Start here.md`, `About me.md` and the like) alone. Run it after a big import, or once a week.
 
 ### Change the structure
 
@@ -277,7 +278,7 @@ Say you want to start composting at home and have no idea where to begin.
 
 **The "Insert template" command is missing.** Turn on Templates in Settings > Core plugins. If the list of templates is empty, open the Templates settings and set the template folder to `Templates` (or your own templates folder).
 
-**How to undo.** The setup only adds files, so undoing it means removing what it added: `VAULT.md`, the `Templates/`, `Views/` and type folders it created, `Home.md` (when it created it), `About me.md`, `Interview log.md`, the skills folder, and the lines it added at the end of your `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Or restore your backup. For a single change, ask your AI: `Undo the last change you made` works best right after the change, in the same session. Every change to the rules also gets a dated line in the change log at the bottom of `VAULT.md`, so you can see what changed and when.
+**How to undo.** The setup only adds files, so undoing it means removing what it added: `VAULT.md`, the `Templates/`, `Views/` and type folders it created, `Home.md` (when it created it), `Start here.md`, `About me.md`, `Interview log.md`, the skills folder, and the lines it added at the end of your `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Or restore your backup. For a single change, ask your AI: `Undo the last change you made` works best right after the change, in the same session. Every change to the rules also gets a dated line in the change log at the bottom of `VAULT.md`, so you can see what changed and when.
 
 ## Going further
 

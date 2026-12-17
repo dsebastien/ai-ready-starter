@@ -16,7 +16,7 @@ New here? Read the [user guide](USER-GUIDE.md).
 
 - **`SETUP.md`**: the guide your AI follows. A short interview (goal first), a design of your note types with you, a plan you approve, and only then the build.
 - **`VAULT.md`, your vault contract**: the rules of your vault, in plain Markdown, in a shape both you and your AI can read. Plus an `AGENTS.md` that tells every agent to read it first, and a `CLAUDE.md` and a `GEMINI.md` that point Claude Code and Gemini CLI to it.
-- **The structure, built for you**: one folder, one template and one Bases view per note type, and a `Home` note that links them.
+- **The structure, built for you**: one folder, one template and one Bases view per note type, and a `Home` note that links them. Plus a `Start here` note for your first week, which you can delete when you're done with it.
 - **The vault skills**, for your own notes:
   - `vault-interview`: five minutes a day, one topic. Your AI asks a few questions and fills your vault with what you tell it. When you keep mentioning something your vault can't hold, it proposes a new note type.
   - `vault-new-note`: creates a note by the rules. Right folder, right name, allowed values only.
@@ -73,6 +73,7 @@ For tips on Obsidian, knowledge management and AI, join [my newsletter](https://
 | `SETUP.md` | The setup guide. Your AI follows it. |
 | `templates/VAULT.md` | The vault contract template. |
 | `templates/AGENTS.md` | Instructions that tell every agent to read `VAULT.md` first. |
+| `templates/Start here.md` | The note for your first week, copied to the root of your vault. |
 | `skills/vault-interview/` | The daily interview. |
 | `skills/vault-new-note/` | Creates notes by the rules. |
 | `skills/vault-check/` | Finds notes that break the rules. |

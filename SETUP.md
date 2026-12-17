@@ -85,7 +85,8 @@ Follow the Folders, Templates and Views sections of the design rules:
 2. Create one template per type.
 3. Write `.obsidian/templates.json`, unless it already names a folder.
 4. Create one view per type.
-5. Create `Home.md`, or add to it when it exists.
+5. Copy `templates/Start here.md` from the kit to the root of the vault, as `Start here.md`. If a note with that name exists, skip this step. It is a short note for your human's first week: what they have now, what to ask you, and where to learn more.
+6. Create `Home.md`, or add to it when it exists. When you copied `Start here.md`, put a link to it first.
 
 Then give your human these steps, because only they can do them in Obsidian:
 
@@ -116,7 +117,7 @@ If your tool cannot install skills by itself, give your human the shortest exact
 - If the vault already has notes, run `vault-check` now. Show the counts and the one fix that clears the most problems first. Fix nothing yet unless asked.
 - If the vault is new, run `vault-interview` now. Say first: "The first interview is about you and what this vault is for. I write it in `About me.md`. The next ones fill your notes." The interview skill keeps `About me.md` and `Interview log.md` at the root.
 
-Show your human the notes you created, as links, and ask them to open `Home.md` in Obsidian: it lists every type with its table.
+Show your human the notes you created, as links, with `Start here.md` first. Ask them to open `Start here.md` in Obsidian for their first week, then `Home.md`: it lists every type with its table.
 
 If the kit folder is inside the vault, ask whether to delete it now. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
 

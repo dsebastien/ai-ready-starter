@@ -6,6 +6,7 @@
 - LLM wiki skills: `wiki-create`, `wiki-ingest`, `wiki-ask`, `wiki-grow`, `wiki-check` and `wiki-graduate`. The wiki rules live in a `## Wikis` section of `VAULT.md`, added with the first wiki.
 - User guide: `USER-GUIDE.md`.
 - The setup offers a first wiki, `AGENTS.md` maps the wiki requests to their skills, and `vault-check` leaves `Wikis/` alone.
+- `Start here.md`: the setup copies it to the root of the vault and links it from `Home.md`. One screen with a first week of requests, where to learn knowledge management, and where the kit comes from. `vault-check` leaves it alone.
 
 ## 1.0.0
 
