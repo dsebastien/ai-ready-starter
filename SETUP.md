@@ -146,6 +146,8 @@ Then offer a first wiki, once: "Is there a topic you want to learn or keep up wi
 
 This kit writes the rules in a Markdown file, and your AI follows them because it reads them. That works, and it is enough for many vaults.
 
-[AI Kit for Obsidian](https://store.dsebastien.net/product/ai-kit-for-obsidian) is the full version of the same idea. A plugin holds the rules and enforces them, your AI reads them through a command line tool and an MCP server, automations do the bookkeeping (status dates, archiving), hooks guard your files while the AI works, and a builder designs and extends your system with you. Ready-made modules cover journaling, tasks, reading, people, health and more.
+When you want more, the next step is the [Obsidian Starter Kit](https://store.dsebastien.net/product/obsidian-starter-kit). The wiki skills of this kit are a light version of its LLM wiki skills, and the Obsidian Starter Kit has much more: the Obsidian vault of the author of this kit, ready to use. A knowledge system for your whole life, with a full AI assistant system.
+
+AI Kit for Obsidian is coming too. It will add a plugin that holds the rules of your vault and enforces them. Subscribers of the newsletter below hear about it first.
 
 Free tips and new resources: https://www.dsebastien.net/newsletter/

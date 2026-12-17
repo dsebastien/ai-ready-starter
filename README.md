@@ -69,9 +69,9 @@ The details, with a worked example from the first source to your own notes, are 
 
 This starter writes the rules in a Markdown file, and your AI follows them because it reads them. For many vaults, that's enough.
 
-The wiki skills are a light version of the LLM wiki skills that are part of the [Obsidian Starter Kit](https://store.dsebastien.net/product/obsidian-starter-kit), and it has much more: my own Obsidian vault, ready to use. A knowledge system for your whole life, with a full AI assistant system.
+When you want more, the next step is the [Obsidian Starter Kit](https://store.dsebastien.net/product/obsidian-starter-kit). The wiki skills of this starter are a light version of its LLM wiki skills, and the kit has much more: my own Obsidian vault, ready to use. A knowledge system for your whole life, with a full AI assistant system.
 
-If you want the rules held and enforced by a plugin, [AI Kit for Obsidian](https://store.dsebastien.net/product/ai-kit-for-obsidian) is the full version of the same idea: the Obsidian Starter Kit plugin stores your note types as structured data, your AI asks it through a command line tool and an MCP server, automations do the bookkeeping, hooks guard your files while the AI works, and a builder designs and extends your system with you.
+AI Kit for Obsidian is coming too. It will add a plugin that holds the rules of your vault and enforces them, and my newsletter subscribers hear about it first.
 
 For tips on Obsidian, knowledge management and AI, join [my newsletter](https://www.dsebastien.net/newsletter/).
 
