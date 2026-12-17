@@ -10,6 +10,7 @@
 - A start with no download: one sentence pasted into an AI tool that can download files and run commands gets the kit and starts the setup. The download steps stay for the other tools.
 - The README, `SETUP.md` and the user guide point to the Obsidian Starter Kit as the next step. AI Kit for Obsidian is announced as coming, with no link.
 - The README, `SETUP.md` and the user guide no longer name Gemini CLI in the lists of AI tools that present the kit. The Gemini CLI support stays, with its instructions: the `GEMINI.md` file and where its skills go.
+- Views: the Bases file of a type leaves out the templates folder, so the template of the type no longer shows up in its table.
 
 ## 1.0.0
 

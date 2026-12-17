@@ -1,5 +1,3 @@
-# Start here
-
 Your vault now has written rules, in [[VAULT]]. Your AI reads them before it writes anything, and its skills follow them when they create a note, check your vault or build a wiki. [[Home]] is your start page: every kind of note, with its table.
 
 The [user guide](https://github.com/dsebastien/ai-ready-starter/blob/main/USER-GUIDE.md) shows how to use all of it, with sentences you can copy.

@@ -74,12 +74,13 @@ The templates work with the Templates core plugin of Obsidian. Its configuration
 
 ## Views
 
-One view per type: `Views/<Folder>.base`, an Obsidian Bases file (a table over notes, built into Obsidian). It filters on the type's tag. Adapt the columns (`order`) to the properties of the type.
+One view per type: `Views/<Folder>.base`, an Obsidian Bases file (a table over notes, built into Obsidian). It filters on the type's tag, and it leaves out the templates folder: the template of a type carries the type's tag too, so without that line it shows up in the table as a note. Use the name of the vault's templates folder, and keep the quotes around the line. Adapt the columns (`order`) to the properties of the type.
 
 ```yaml
 filters:
   and:
     - file.hasTag("type/project")
+    - '!file.inFolder("Templates")'
 views:
   - type: table
     name: All
