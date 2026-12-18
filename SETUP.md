@@ -26,7 +26,7 @@ Everything below is for you, the agent. You will set up an AI-ready Obsidian vau
 
 The kit folder is the folder that holds this file, usually `ai-ready-starter/` inside the vault. You copy files from it into the vault. Never treat the kit folder as part of the vault: do not read its files as notes and do not check them. If you cannot find `templates/` and `skills/` next to this file, ask your human where they unzipped the kit. The download link is https://github.com/dsebastien/ai-ready-starter/releases/latest/download/ai-ready-starter.zip.
 
-When you download the kit yourself, save the file as `ai-ready-starter.zip` in the current folder and unzip it there. On Windows, when `unzip` is missing, `tar -xf ai-ready-starter.zip` or PowerShell's `Expand-Archive` work. If an `ai-ready-starter` folder already exists, ask your human before you replace it. If the download fails, tell your human to download the zip in a browser from the same link and to unzip it in this folder.
+When you download the kit yourself, save the file as `ai-ready-starter.zip` in the current folder and unzip it there. On Windows, when `unzip` is missing, use PowerShell's `Expand-Archive`, or run `tar -xf ai-ready-starter.zip` in PowerShell: the `tar` of Git Bash does not read zip files. If an `ai-ready-starter` folder already exists, ask your human before you replace it. If the download fails, tell your human to download the zip in a browser from the same link and to unzip it in this folder.
 
 There are three parts:
 
@@ -96,7 +96,7 @@ Follow the Folders, Templates and Views sections of the design rules:
 3. Write `.obsidian/templates.json`, unless it already names a folder.
 4. Create one view per type.
 5. Copy `templates/Start here.md` from the kit to the root of the vault, as `Start here.md`. It is a short note for your human's first week: what they have now, what to ask you, and where to learn more. If a note with that name already exists at the root, leave it alone and add no link to it in `Home.md`. Tell your human in one sentence that the first-week note was not added, and that it is in the kit folder, at `templates/Start here.md`.
-6. Create `Home.md`, or add to it when it exists. When you copied `Start here.md`, put a link to it first: on the first line under the title of `Home.md`, or on the first line of the file when it has no title.
+6. Create `Home.md`, or add to it when it exists. A new `Home.md` starts with a title: `# Home`, or the word for "Home" in the owner's language. When you copied `Start here.md`, put a link to it first: on the first line under the title of `Home.md`, or on the first line of the file when it has no title.
 
 Then give your human these steps, because only they can do them in Obsidian:
 
@@ -127,9 +127,9 @@ If your tool cannot install skills by itself, give your human the shortest exact
 - If the vault already has notes, run `vault-check` now. Show the counts and the one fix that clears the most problems first. Fix nothing yet unless asked.
 - If the vault is new, run `vault-interview` now. Say first: "The first interview is about you and what this vault is for. I write it in `About me.md`. The next ones fill your notes." The interview skill keeps `About me.md` and `Interview log.md` at the root.
 
-Show your human the notes you created, as links. When you copied `Start here.md`, put it first, and ask them to open it in Obsidian for their first week, then `Home.md`. Otherwise, ask them to open `Home.md` in Obsidian. `Home.md` lists every type with its table.
+If your tool does not see the new skill yet (some AI tools load new skills only after a restart), read its `SKILL.md` in the folder where you installed it and follow it, and tell your human that a restart of the tool makes the skills available by name.
 
-If the kit folder is inside the vault, ask whether to delete it now, with `ai-ready-starter.zip` when you downloaded it yourself. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
+Show your human the notes you created, as links. When you copied `Start here.md`, put it first, and ask them to open it in Obsidian for their first week, then `Home.md`. Otherwise, ask them to open `Home.md` in Obsidian. `Home.md` lists every type with its table.
 
 Then say, in your words:
 
@@ -142,7 +142,9 @@ Then say, in your words:
 
 When you copied `Start here.md`, end with one more sentence that points to it: "For your first week, open Start here.md. It has one request a day to try."
 
-Then offer a first wiki, once: "Is there a topic you want to learn or keep up with? I can start a wiki on it now." On a yes, follow `wiki-create`. On a no, stop here.
+Then offer a first wiki, once: "Is there a topic you want to learn or keep up with? I can start a wiki on it now." On a yes, follow `wiki-create`.
+
+Last, if the kit folder is inside the vault, ask whether to delete it now, with `ai-ready-starter.zip` when you downloaded it yourself. The vault no longer needs it: the skills hold everything they use, and the user guide (`USER-GUIDE.md`) is also online at https://github.com/dsebastien/ai-ready-starter. Delete it only after a yes.
 
 ---
 
