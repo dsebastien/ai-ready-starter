@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.1
+
+- README and user guide: `wiki-ingest` keeps a copy of a link or a file in `raw/`, and reads a note of the vault in place without changing it.
+- User guide, "How to undo": `Start here.md` is on the list of added files only when the setup created it.
+- `VAULT.md` template and example contracts: the inbox rule says that the notes that belong at the root stay there, so an agent that reads only the contract leaves them alone.
+- `vault-interview` skips the kit folder when it counts and reads the notes, like `vault-check`.
+- Setup guide (`SETUP.md`): the setup runs its first skill even when the AI tool loads new skills only after a restart; exact unzip commands for Windows; a new `Home.md` starts with a title; the question about deleting the kit folder now comes last, after the closing words and the offer of a first wiki.
+
 ## 1.0.0
 
 - Setup guide (`SETUP.md`): goal-first interview, note type design, plan approval, `VAULT.md` contract, folders, templates, one Bases view per type, `Home.md`.
