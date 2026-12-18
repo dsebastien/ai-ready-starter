@@ -8,7 +8,7 @@ Last change: 2026-11-28, contract created
 
 ## Vault-wide rules
 
-- Notes without a type go to `Inbox/`.
+- Notes without a type go to `Inbox/`. The notes that belong at the root stay there: `VAULT.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `Home.md`, `Start here.md`, `About me.md` and `Interview log.md`.
 - Dates use `YYYY-MM-DD`. Date and time use `YYYY-MM-DDTHH:mm`.
 - Notes link to each other with wikilinks: `[[Note name]]`. A link property holds a wikilink in quotes: `project: "[[The lighthouse novel]]"`.
 - Every typed note has the tag of its type in `tags`, and the properties of its type, in the order below.
