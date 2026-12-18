@@ -1,6 +1,6 @@
 ---
 name: wiki-ingest
-description: "Adds a source to an LLM wiki: a web page, a PDF or other file, pasted text, or a note of the vault. Keeps a copy in the wiki's raw folder, writes a source summary, updates every article the source touches, creates articles for new concepts, flags contradictions, and updates the index and the log. Use when the user says 'ingest this', 'add this to the wiki', 'read this for my wiki', 'add this source', drops a file in a wiki's raw folder, or gives a link while a wiki is the topic."
+description: "Adds a source to an LLM wiki: a web page, a PDF or other file, pasted text, or a note of the vault. Keeps a copy of a link or a file in the wiki's raw folder (a note stays where it is, unchanged), writes a source summary, updates every article the source touches, creates articles for new concepts, flags contradictions, and updates the index and the log. Use when the user says 'ingest this', 'add this to the wiki', 'read this for my wiki', 'add this source', drops a file in a wiki's raw folder, or gives a link while a wiki is the topic."
 ---
 
 # wiki-ingest
