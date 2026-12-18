@@ -184,7 +184,7 @@ Create comes first. After that, use the other moves in any order, as often as yo
 | You say | What happens |
 | --- | --- |
 | `Create a wiki on composting.` | Your AI asks what the wiki is about, what you want from it, what to leave out, and whether you have sources. Then it creates the folder, the index, the log and the tables, and can write the first articles. |
-| `Ingest this: <a link, a file, or "my note X">` | Your AI keeps a copy of the source in `raw/`, writes a summary of it, updates every article it touches, creates articles for important new topics, and flags any contradiction. |
+| `Ingest this: <a link, a file, or "my note X">` | Your AI keeps a copy of a link or a file in `raw/` (your note stays where it is, unchanged), writes a summary of the source, updates every article it touches, creates articles for important new topics, and flags any contradiction. |
 | `Ask the wiki: what can't I put in a cold compost bin?` | An answer from the wiki only, with links to the articles it used, what the wiki is unsure about, and what it doesn't cover. A good answer can be saved as a new article. |
 | `Grow the wiki.` | Your AI ranks the gaps (topics many articles link to, thin articles, open questions, articles with one source), proposes a few, and works on the ones you pick. It can search the web only if your tool can browse and you agree; every page it uses is kept as a source. |
 | `Check the wiki.` | A health check: broken links, articles nothing links to, contradictions, claims without a source, an index that no longer matches, sources never ingested, articles waiting for your review, and the setup of the wiki (its line in `VAULT.md`, its tables, the link from `Home.md`). Mechanical fixes after your yes. |
@@ -288,7 +288,7 @@ Say you want to start composting at home and have no idea where to begin.
 
 **The "Insert template" command is missing.** Turn on Templates in Settings > Core plugins. If the list of templates is empty, open the Templates settings and set the template folder to `Templates` (or your own templates folder).
 
-**How to undo.** The setup only adds files, so undoing it means removing what it added: `VAULT.md`, the `Templates/`, `Views/` and type folders it created, `Home.md` (when it created it), `Start here.md`, `About me.md`, `Interview log.md`, the skills folder, and the lines it added at the end of your `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Or restore your backup. For a single change, ask your AI: `Undo the last change you made` works best right after the change, in the same session. Every change to the rules also gets a dated line in the change log at the bottom of `VAULT.md`, so you can see what changed and when.
+**How to undo.** The setup only adds files, so undoing it means removing what it added: `VAULT.md`, the `Templates/`, `Views/` and type folders it created, `Home.md` (when it created it), `Start here.md` (when it created it), `About me.md`, `Interview log.md`, the skills folder, and the lines it added at the end of your `AGENTS.md`, `CLAUDE.md` and `GEMINI.md`. Or restore your backup. For a single change, ask your AI: `Undo the last change you made` works best right after the change, in the same session. Every change to the rules also gets a dated line in the change log at the bottom of `VAULT.md`, so you can see what changed and when.
 
 ## Going further
 

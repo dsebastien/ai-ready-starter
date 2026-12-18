@@ -24,7 +24,7 @@ New here? Read the [user guide](USER-GUIDE.md).
   - `vault-evolve`: changes the rules with you, then brings your notes in line.
 - **The wiki skills**, for the knowledge your AI writes from your sources:
   - `wiki-create`: starts a wiki on one topic, and adds the wiki rules to `VAULT.md` the first time. It also works in a vault without the setup.
-  - `wiki-ingest`: reads a source (a link, a file, a note), keeps a copy, summarizes it and updates every article it touches.
+  - `wiki-ingest`: reads a source (a link, a file, a note), keeps a copy of a link or a file (a note stays where it is, unchanged), summarizes it and updates every article it touches.
   - `wiki-ask`: answers your questions from the wiki, with links to the articles it used, and says what the wiki doesn't know.
   - `wiki-grow`: finds the gaps and fills them, from your sources, your notes, and the web when your tool can browse and you agree.
   - `wiki-check`: finds broken links, contradictions, claims without a source and articles waiting for your review.
