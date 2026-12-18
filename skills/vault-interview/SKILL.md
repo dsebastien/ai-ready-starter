@@ -11,7 +11,7 @@ Fill the vault a little each day by talking with its owner. Five minutes, one to
 
 ### 1. Read the state
 
-Read `VAULT.md`, `About me.md` at the root of the vault if it exists, and `Interview log.md` if it exists. Count the notes of each type and look at how full they are.
+Read `VAULT.md`, `About me.md` at the root of the vault if it exists, and `Interview log.md` if it exists. Count the notes of each type and look at how full they are. Skip the kit folder (`ai-ready-starter/`) when it is still there.
 
 ### 2. Find the most useful gap
 
